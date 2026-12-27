@@ -12,7 +12,14 @@ See the wiki [here](https://github.com/SnipUndercover/CelesteModdingWiki/wiki).
 
 Simply clone the repository with `--recursive`.
 ```
-git clone --recursive git@github.com:SnipUndercover/CelesteModdingWiki.git
+git clone --recursive https://github.com/SnipUndercover/CelesteModdingWiki.git
 ```
 
 The wiki pages are available under the `Wiki` submodule.
+
+If you wish to use the SSH protocol, after cloning, run this in the
+repository:
+```
+git config url."ssh://git@".insteadOf "https://"
+```
+
