@@ -13,7 +13,7 @@ It will make my life a lot easier.
 - Capitalize the first word, unless it's a literal name like `everest.yaml`.
 - Use hyphens as word separators.
 - Write articles using the [GitHub Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-  (:link:) syntax.
+  ( :link: ) syntax.
 - Prefer a monospaced font when editing articles.
 - Hard wrap lines at 80 columns max where possible. Markdown will join
   the lines together.
@@ -23,7 +23,7 @@ It will make my life a lot easier.
   (`\`).
 - Link to other articles where possible. If a concept is not covered by this
   wiki, linking to a Wikipedia article about the concept may be beneficial.
-- External links should be marked with a (:link:) emoji immediately after
+- External links should be marked with a ( :link: ) emoji immediately after
   the link.
 - If an article or section assumws familiarity with another article, section,
   or concept, add a note alert mentioning so.
