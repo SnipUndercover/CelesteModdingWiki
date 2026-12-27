@@ -25,7 +25,7 @@ It will make my life a lot easier.
   wiki, linking to a Wikipedia article about the concept may be beneficial.
 - External links should be marked with a ( :link: ) emoji immediately after
   the link.
-- If an article or section assumws familiarity with another article, section,
+- If an article or section assumes familiarity with another article, section,
   or concept, add a note alert mentioning so.
 - Add a Table of Content after the title and brief summary.
 - Sections further down may assume the user has already read and familiarized
