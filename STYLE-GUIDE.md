@@ -48,5 +48,5 @@ Markdown documents.
   `SummitCheckpoint.ConfettiRenderer`, `theoCrystal`, et cetera.
   - Plural forms of the above should not be part of monospaced text.
 - Use (but don't overuse) [alerts](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts)
-  if something requires the user's attention.
+  ( :link: ) if something requires the user's attention.
 
